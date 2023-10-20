@@ -30,5 +30,5 @@ De keuze voor Vue.js en Strapi als technologiestack voor de profielpagina van OB
 
 
 ![image](https://github.com/Duneyasaleh/choices-choices-the-tech-stack/assets/54691201/8eb083a9-876c-47c9-b4b4-303b9660a074)
-![image](https://github.com/Duneyasaleh/choices-choices-the-tech-stack/assets/54691201/7b382609-42dd-4c5d-a972-0bccf5a24ba5)
+![Schermafbeelding 2023-10-20 010144](https://github.com/Duneyasaleh/choices-choices-the-tech-stack/assets/54691201/3769e13c-16d4-44db-9d51-ee192a165e56)
 
