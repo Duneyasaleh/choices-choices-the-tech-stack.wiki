@@ -27,3 +27,8 @@ Strapi versnelt het ontwikkelingsproces door een intuïtieve interface te bieden
 **Conclusie:**
 
 De keuze voor Vue.js en Strapi als technologiestack voor de profielpagina van OBA-leden is gebaseerd op zowel gebruikerservaring als ontwikkelingservaring. Vue.js biedt een rijke gebruikerservaring door interactieve front-endcomponenten te creëren, terwijl Strapi efficiënt contentbeheer mogelijk maakt. Deze combinatie is goed doordacht en zal naar verwachting leiden tot een succesvolle en tevredenstellende oplossing voor zowel OBA-leden als ontwikkelaars.
+
+
+![image](https://github.com/Duneyasaleh/choices-choices-the-tech-stack/assets/54691201/8eb083a9-876c-47c9-b4b4-303b9660a074)
+![image](https://github.com/Duneyasaleh/choices-choices-the-tech-stack/assets/54691201/7b382609-42dd-4c5d-a972-0bccf5a24ba5)
+
