@@ -9,5 +9,9 @@ Tijdens mijn deel van de review had ik het geluk om een bijzonder nuttig YouTube
 Het is vermeldenswaard dat de sessie over het algemeen zeer leerzaam was, en ik waardeerde de geduldige samenwerking met Rosa en Jalal. We deelden kennis en ervaringen op een constructieve manier en leerden van elkaars benaderingen. Dit proces van het eigen maken van aangeboden en zelf gevonden materiaal, gecombineerd met het delen van deze ervaringen binnen de squad, heeft ons geholpen om gezamenlijk te groeien en onze kennis uit te breiden. Het benadrukte het belang van samenwerken en leren van anderen in ons team.
 
 
+youtube filmpje: https://www.youtube.com/watch?v=KACRKFZFIQo
+
+
+
 
 
